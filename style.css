@@ -4,3 +4,5 @@ main { max-width: 640px; margin: 2rem auto; padding: 1.5rem; }
 h1 { font-size: 1.5rem; margin-bottom: 0.5rem; }
 button { background: #3b82f6; color: white; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
 input { padding: 0.5rem; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: inherit; }
+
+.dark { background: #020617; }
