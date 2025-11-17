@@ -3,3 +3,6 @@ const app = document.getElementById('content');
 app.textContent = 'App loaded.';
 
 function tick() { seconds--; render(); }
+
+let dark = localStorage.getItem('theme') === 'dark';
+function toggleTheme() { dark = !dark; document.body.classList.toggle('dark', dark); }
