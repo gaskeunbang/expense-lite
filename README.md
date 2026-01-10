@@ -5,3 +5,7 @@ Lightweight personal expense tracker
 ## Run
 
 Open `index.html` in browser.
+
+## Update 9
+
+- improved performance
