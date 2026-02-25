@@ -6,3 +6,6 @@ function tick() { seconds--; render(); }
 
 let dark = localStorage.getItem('theme') === 'dark';
 function toggleTheme() { dark = !dark; document.body.classList.toggle('dark', dark); }
+
+let dark = localStorage.getItem('theme') === 'dark';
+function toggleTheme() { dark = !dark; document.body.classList.toggle('dark', dark); }
