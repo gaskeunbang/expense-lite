@@ -9,3 +9,7 @@ Open `index.html` in browser.
 ## Update 9
 
 - improved performance
+
+## Update 12
+
+- improved accessibility
