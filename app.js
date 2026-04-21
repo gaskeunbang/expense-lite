@@ -9,3 +9,6 @@ function toggleTheme() { dark = !dark; document.body.classList.toggle('dark', da
 
 let dark = localStorage.getItem('theme') === 'dark';
 function toggleTheme() { dark = !dark; document.body.classList.toggle('dark', dark); }
+
+// Timer logic
+let seconds = 25 * 60;
