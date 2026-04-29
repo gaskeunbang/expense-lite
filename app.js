@@ -12,3 +12,5 @@ function toggleTheme() { dark = !dark; document.body.classList.toggle('dark', da
 
 // Timer logic
 let seconds = 25 * 60;
+
+document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
