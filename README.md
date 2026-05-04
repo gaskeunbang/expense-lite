@@ -13,3 +13,7 @@ Open `index.html` in browser.
 ## Update 12
 
 - improved accessibility
+
+## Update 16
+
+- improved accessibility
