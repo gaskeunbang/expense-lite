@@ -21,3 +21,7 @@ Open `index.html` in browser.
 ## Update 19
 
 - improved accessibility
+
+## Update 20
+
+- improved accessibility
