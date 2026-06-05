@@ -8,3 +8,5 @@ input { padding: 0.5rem; border-radius: 6px; border: 1px solid #334155; backgrou
 .dark { background: #020617; }
 
 .dark { background: #020617; }
+
+@media (max-width: 480px) { main { padding: 1rem; } }
