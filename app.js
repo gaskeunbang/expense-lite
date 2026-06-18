@@ -14,3 +14,5 @@ function toggleTheme() { dark = !dark; document.body.classList.toggle('dark', da
 let seconds = 25 * 60;
 
 document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
+
+document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
