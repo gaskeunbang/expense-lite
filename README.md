@@ -25,3 +25,7 @@ Open `index.html` in browser.
 ## Update 20
 
 - improved accessibility
+
+## Update 25
+
+- improved UX
