@@ -16,3 +16,5 @@ let seconds = 25 * 60;
 document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
 
 document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
+
+document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
