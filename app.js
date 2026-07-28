@@ -18,3 +18,5 @@ document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
 document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
 
 document.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
+
+function randomQuote() { return quotes[Math.floor(Math.random()*quotes.length)]; }
